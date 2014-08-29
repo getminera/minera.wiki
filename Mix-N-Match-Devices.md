@@ -19,7 +19,7 @@ This will connect you to the running miner, and you should see output like so:
   1: ZUS 1:24    : Blizzard       328 MHz   | 1.446M / 1.443Mh/s WU:1468.5/m
   2: ZUS 1:23    : Blizzard       328 MHz   | 1.428M / 1.421Mh/s WU: 663.2/m
   3: ZUS 1:22    : Blizzard       328 MHz   | 1.447M / 1.442Mh/s WU: 852.7/m
-  4: ZUS **A402ZMRX**: Hurricane X3   330 MHz   | 15.57M / 15.51Mh/s WU:6063.6/m
+  4: ZUS A402ZMRX: Hurricane X3   330 MHz   | 15.57M / 15.51Mh/s WU:6063.6/m
   5: ZUS 1:21    : Blizzard       328 MHz   | 1.446M / 1.399Mh/s WU: 568.5/m
   6: ZUS 1:20    : Blizzard       328 MHz   | 1.447M / 1.442Mh/s WU:1136.9/m
   7: ZUS 1:19    : Blizzard       328 MHz   | 1.446M / 1.439Mh/s WU:1515.9/m
