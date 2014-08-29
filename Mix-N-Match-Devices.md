@@ -6,7 +6,7 @@ Steps:
 1. ssh into minera
 2. run 'screen -x'
 This will connect you to the running miner, and you should see output like so:
-`
+```
  cgminer version 4.3.5 - Started: [2014-08-29 23:52:19]
 --------------------------------------------------------------------------------
  (5s):30.22M (1m):33.09M (5m):68.28M (15m):42.31M (avg):29.82Mh/s
@@ -39,7 +39,7 @@ This will connect you to the running miner, and you should see output like so:
  [2014-08-29 23:57:40] Accepted 5f499c28 Diff 688/512 ZUS 4 pool 0
  [2014-08-29 23:57:41] Accepted 2e1fd99c Diff 1.42K/512 ZUS 8 pool 0
  [2014-08-29 23:57:42] Accepted 0d685046 Diff 4.89K/512 ZUS 7 pool 0
-`
+```
 
 **A402ZMRX** is the identifier you need.
 
