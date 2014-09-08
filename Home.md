@@ -19,6 +19,8 @@ https://github.com/luke-jr/bfgminer
 
 ### CGMiner
 
+https://github.com/ckolivas/cgminer
+
 ### CPUMiner
 
 https://github.com/siklon/cpuminer-gc3355
