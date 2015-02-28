@@ -2,6 +2,8 @@
 
 You are free to collaborate to this wiki. We'd like to write down any miner config or mining hints that could be helpful for everybody.
 
+You can find some [configuration examples](http://getminera.com/help) to setup your preferred miner software (Bfgminer, Cgminer, Cpuminer) here: [http://getminera.com/help](http://getminera.com/help)
+
 ## Miner configurations
 
 ### BFGMiner
