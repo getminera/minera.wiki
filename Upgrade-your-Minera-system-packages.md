@@ -6,7 +6,7 @@ Minera web update doesn't upgrade the system packages so here are the instructio
 
 Connect via SSH or run the web terminal and run the following commands:
 
-> sudo apt-get update
-> sudo apt-get upgrade
+    sudo apt-get update
+    sudo apt-get upgrade
 
 This could take a while (I mean also an hour, it's slow), but after that you can run your Minera SD Card in any Raspberry PI model, new ones included.
