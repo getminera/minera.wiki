@@ -26,8 +26,8 @@ It should contains lines like these, but of course change the relative ones with
     update_config=1
 
     network={
-        ssid="befree"
-        psk="Comequandofuoripiove"
+        ssid="<YOUR-SSID>"
+        psk="<YOUR-PASSKEY>"
         proto=RSN
         key_mgmt=WPA-PSK
         pairwise=CCMP
