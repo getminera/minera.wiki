@@ -1,0 +1,1 @@
+Get Minera your next [Bitcoin mining dashboard](http://getminera.com)
