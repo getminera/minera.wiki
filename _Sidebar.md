@@ -1,5 +1,7 @@
 * [Getting started](https://github.com/michelem09/minera/wiki/Getting-started)
- * [Image install](https://github.com/michelem09/minera/wiki/Getting-started#install)
+ * [Standard install](https://github.com/michelem09/minera/wiki/Getting-started#standard-install)
+ * [Manual install](https://github.com/michelem09/minera/wiki/Getting-started#manual-install)
+ * [Update](https://github.com/michelem09/minera/wiki/Getting-started#update)
 * [Configure Wifi](https://github.com/michelem09/minera/wiki/Configure-Wifi)
 * [Local miners](https://github.com/michelem09/minera/wiki/Local-miners)
 * [Network miners](https://github.com/michelem09/minera/wiki/Network-mining-devices)
