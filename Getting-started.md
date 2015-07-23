@@ -86,3 +86,26 @@ Please follow the commands below to recompile/build your miner softwares (bfgmin
 ### Ready
 
 Now you are ready to mine with your brand new Minera controller.
+
+## Update
+
+Minera is frequently updated with new code to fix bugs and add new features. The author recommends to have always the latest version available running on your system.
+
+### Automatic update
+
+When a new version is available you will notice a red "info" icon on the top right corner (near the link "Help") of the web interface. Clicking it you will have a dropdown menu with the button to run the automatic update.
+Follow the steps and in about 3 minutes you will have your Minera completely updated.
+
+### Manual update
+
+If you are in trouble with the automatic update or if you'd like to do the update manually just connect to your Minera via SSH (you can also use the web terminal window) and do:
+
+    cd /var/www/minera
+    sudo git fetch --all && sudo git reset --hard origin/master && sudo ./upgrade_minera.sh
+
+This will run the git update (code) and the upgrade script needed in some circumstances.
+
+You could want also to update only the code, for that just do this:
+
+    cd /var/www/minera
+    sudo git fetch --all && sudo git reset --hard origin/master
