@@ -38,6 +38,10 @@ You can simply install Minera on your current Linux controller. Check if it's De
 
 When you have your system ready, ssh into it and install Minera.
 
+You can use this script to install everything you need, or use the manual step below:
+
+    curl -o- https://raw.githubusercontent.com/michelem09/minera/master/install_minera_ubuntu.sh | sudo bash
+
 Skip this step and continue below if you have a web server with PHP installed.
 
     sudo apt-get install -y lighttpd php5-cgi
