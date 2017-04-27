@@ -1,1 +1,1 @@
-Get Minera your next [Bitcoin mining dashboard](http://getminera.com)
+Get Minera your next [Bitcoin mining dashboard](https://getminera.com) - Try to [trade with Bitcoin binary options](https://betcoins.co)
