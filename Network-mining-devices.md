@@ -26,6 +26,17 @@ in a config file, or:
 
 in a command line.
 
+### Antminer S9 / L3+ / D3
+
+Since version 0.9.x Minera support also:
+
+* Antminer S9
+* Antminer L3+
+* Antminer D3
+
+You don't need to do anything in your Antminer, just boot up and get its IP.
+Then go to the settings page of your Minera and add it as network miner, select the right Type and save.
+
 ### Antminer S1
 
 * SSH into AntMiner (default `user/password: root/root`)
