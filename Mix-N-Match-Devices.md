@@ -45,6 +45,8 @@ This will connect you to the running miner, and you should see output like so:
 
 Do CTRL-A then d to detach from the screen session.
 
+Return to Minera web interface.
+
 Enter **--zeus-options A402ZMRX,64,330** into **Extra options**, then save and restart the miner.  This way, you can specify options based on the identifier and not on it's location in the usb chain which changes.
 
 If this was helpful feel free to donate some Devcoin (DVC):  12w1ZwFvQBGehWJQ4weyU6FKhHCocGJvHM
